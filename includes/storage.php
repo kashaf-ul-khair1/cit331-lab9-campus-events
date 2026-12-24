@@ -46,3 +46,4 @@ function findEvent(array $events, int $id): ?array
         }
     }
     return null;
+}
