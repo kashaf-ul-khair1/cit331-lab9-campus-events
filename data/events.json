@@ -77,17 +77,6 @@
         "poster": null
     },
     {
-        "id": 8,
-        "title": "<b>Bold</b><script>alert(1)</script>",
-        "category": "Social",
-        "date": "2026-12-31",
-        "place": "<b>Bold</b><script>alert(1)</script>",
-        "seats": 11,
-        "email": "xyz@gmail.com",
-        "description": "abcdefghijhk",
-        "poster": null
-    },
-    {
         "id": 9,
         "title": "abc",
         "category": "Workshop",
