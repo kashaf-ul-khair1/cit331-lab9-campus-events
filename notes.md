@@ -121,12 +121,15 @@ It stop uploaded PHP files from running on server.
 upload_max_filesize set the maximum file size
 post_max_size sets the maximum size of the whole upload.
 
-
-
-
-
-
-
-
-
+## --------------------------------------------------------------------------
+## Task 7: attack table
+| # | What I did | What happened | Code that stopped it |
+| 1 | Add script code in title | No alert appeared, it shown as a text  | e |
+| 2 | Add script code in search.  | it show as a text | e |
+| 3 | Open delete.php directly. | 405 error appear| POST |
+| 4 | Change ID to abc | Event was delete because browser sent number | filter_var (testnotpass) |
+| 5 | Upload  2 MB image | file size error | file size check |
+| 6 | Upload a text file fake.png | image error appear | finfo |
+| 7 | opened data, upload folders. | 403 forbidden | htaccess |
+| 8 | sent wrong id to api | json error appear | id check |
 

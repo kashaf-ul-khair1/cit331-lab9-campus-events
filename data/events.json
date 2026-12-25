@@ -66,36 +66,14 @@
         "poster": null
     },
     {
-        "id": 7,
-        "title": "hey",
-        "category": "Talk",
-        "date": "2026-12-31",
-        "place": "lahore",
-        "seats": 17,
-        "email": "abcdef@gmail.com",
-        "description": "hey i am acde efgh",
-        "poster": null
-    },
-    {
-        "id": 9,
+        "id": 8,
         "title": "abc",
-        "category": "Workshop",
-        "date": "2026-12-29",
+        "category": "Social",
+        "date": "2027-01-07",
         "place": "room 210",
         "seats": 71,
-        "email": "typ@gmail.com",
-        "description": "heyabcsgh",
-        "poster": null
-    },
-    {
-        "id": 10,
-        "title": "hie",
-        "category": "Workshop",
-        "date": "2027-01-05",
-        "place": "room 111",
-        "seats": 117,
-        "email": "vgt@gmail.com",
-        "description": "ghkjkk",
-        "poster": null
+        "email": "abc@gmail.com",
+        "description": "asdfghjkl",
+        "poster": "b9cb30ad52f31759.png"
     }
 ]
