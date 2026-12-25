@@ -16,6 +16,7 @@ The usort() needs a comparison function as its second argument. <=> compares two
 5. Why is an array of records the same shape as JSON? 
 It contain multiple associative arrays. It has same structure as JSON objects inside a JSON array.
 
+## --------------------------------------------------------------------------
 ## Task 2: storage
 1. What does LOCK_EX do and why does a web application need it?
 It allow only one person to write to the file at a time. It helps protect the data.
@@ -39,6 +40,7 @@ Events after restoring	6
 5. What would happen to the data if two visitors saved at the same instant without a lock? 
 One visitor changes could overwrite the other visitors changes and some data could be lost.
 
+## --------------------------------------------------------------------------
 ## Task 3: list
 | Address | Events shown |
 | category=Workshop | 2 |
@@ -59,6 +61,22 @@ It only show safe messages and stop the harmful code from running.
 4. Which array functions calculate the statistics? 
 count(), array_sum() and array_unique() are array functions that calculate the statistics.
 
+## --------------------------------------------------------------------------
+## Task 4: add
+1. What is Post-Redirect-Get and which problem does it solve? 
+after submitting the form page redirect to another page. It stop the form from submitting again when we refresh.
+
+2. Which function validated the seats? What does it return for "ten"? 
+filter_var() function checks the seats. It returns false for "ten" because it not a number.
+
+3. How is the date validated (two checks)? 
+It checks the date format and make sure the date is valid.
+
+4. What was the message when I changed the category value in DevTools? 
+In website it showed an error because Hacking is not allowed.
+
+5. Where should text be escaped: when it is saved or when it is printed? Why?
+Text should be escaped when it is printed. It stop html and js code from running.
 
 
 
