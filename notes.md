@@ -100,6 +100,29 @@ It helps stop users from deleting the wrong files.
 4. What does fputcsv do for a value that contains a comma? 
 It put the value in quotes so comma does not break columns.
 
+## --------------------------------------------------------------------------
+## Task 6: upload
+| Test | Result |
+| Normal PNG | uploaded successfully |
+| File over 1 MB | file size is too large |
+| fake.jpg (really text) | not a real image |
+| shell.png (really PHP) | not a real image |
+ 
+1. Why is the real type checked with finfo and not with the file name or the browser's type? 
+because file names can be change. finfo check what type of the file really is.
+
+2. Why does the file get a random name? 
+to avoid files having the same name and replace each other.
+
+3. What does .htaccess in uploads protect against? 
+It stop uploaded PHP files from running on server.
+
+4. Which PHP settings limit upload size? (Search upload_max_filesize in php.ini.) 
+upload_max_filesize set the maximum file size
+post_max_size sets the maximum size of the whole upload.
+
+
+
 
 
 
