@@ -78,5 +78,32 @@ In website it showed an error because Hacking is not allowed.
 5. Where should text be escaped: when it is saved or when it is printed? Why?
 Text should be escaped when it is printed. It stop html and js code from running.
 
+## --------------------------------------------------------------------------
+## Task 5: delete and export
+Address|	    Status   |	What the page shows
+events.php|    	  200    |	Events list
+delete.php|	      405    |  Method Not Allowed 
+nonexistent.php|  404    |  Page not found
+data/events.json| 403    |  Access forbidden
+export.php|       200    |  CSV file download
+
+ 
+1. Why must delete use POST? 
+POST is used to delete an event safely.
+
+2. What do the two headers in export.php do? 
+They tell the browser to download the file as csv.
+
+3. Why does delete.php use basename() before unlink()? 
+It helps stop users from deleting the wrong files.
+
+4. What does fputcsv do for a value that contains a comma? 
+It put the value in quotes so comma does not break columns.
+
+
+
+
+
+
 
 
