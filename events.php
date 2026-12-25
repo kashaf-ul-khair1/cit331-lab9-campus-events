@@ -93,6 +93,10 @@ require __DIR__ . "/includes/header.php";
   <?php foreach ($shown as $ev): ?>
     <tr class="<?= $ev["date"] < $today ? "past" : "" ?>">
       <td><!-- POSTER --></td>
+      <?php if (!empty($ev["poster"])): ?>
+          <img class="thumb" src="uploads/<?= e(basename((string) $ev["poster"])) ?>" alt="Poster of <?= e($ev["title"]) ?>">
+        <?php endif; ?>
+
       <td><strong><?= e($ev["title"]) ?></strong><br><small><?= e($ev["description"]) ?></small></td>
       <td><span class="tag"><?= e($ev["category"]) ?></span></td>
       <td><?= e(formatDate($ev["date"])) ?></td>
